@@ -17,6 +17,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | WPS 会员 | WPS 会员解锁 | https://yfamilys.com/rewrite/WPS.conf |
 | 迅雷会员 | 迅雷会员解锁 | https://yfamilys.com/rewrite/thunder.conf |
 | B 站去广告 | 哔哩哔哩去广告 | https://yfamilys.com/rewrite/biliad.conf |
+| 美图秀秀 VIP | 美图秀秀 VIP 解锁 | https://yfamilys.com/rewrite/meituxx.conf |
+| 喜马拉雅去广告 | 喜马拉雅去广告 | https://yfamilys.com/rewrite/xmlyad.conf |
+| 酷我音乐会员 | 酷我音乐会员解锁 | https://yfamilys.com/rewrite/KuwoVip.conf |
+| Notability Plus | Notability Plus 解锁 | https://yfamilys.com/rewrite/notability.conf |
+| 百度网盘加速 | 百度网盘倍速播放、会员相关功能 | https://yfamilys.com/rewrite/BaiduCloud.conf |
 
 更多重写见该仓库 README，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`，例如：百度云加速（BaiduCloud.conf）、扫描全能王（CamScanner.conf）、Emby、酷我（KuwoVip.conf）、财新（caixin.conf）、YouTube 去广告（youtube.conf）、微信去广告（wechatad.conf）、微博去广告（weiboad.conf）、喜马拉雅（xmlyad.conf）、Notability、Xmind、Calm、Lightroom、百度文库（bdwk.conf）、阿里云盘签到（aliyun.conf）、高德地图去广告（gddt.conf）、禁用 iOS 更新（DisableUpdate.conf）。
 
