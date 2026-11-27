@@ -57,10 +57,54 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 句读 | 句读解锁 | https://yfamilys.com/rewrite/judou.conf |
 | 奈飞评分 | Netflix 评分显示 | https://yfamilys.com/rewrite/Ratings.conf |
 | 代理链路检测 | 代理链路检测工具 | https://yfamilys.com/rewrite/NodeLinkCheck.conf |
-| 波点音乐 | 波点音乐解锁 | https://yfamilys.com/rewrite/Bodian.conf |
+| 波点音乐 | 波点音乐去广告 | https://yfamilys.com/rewrite/Bodian.conf |
 | Daily Yoga | Daily Yoga 解锁 | https://yfamilys.com/rewrite/daily-yoga.conf |
 | MyFitnessPal | MyFitnessPal 解锁 | https://yfamilys.com/rewrite/myfitnesspal.conf |
 | 酷我数字专辑 | 酷我数字专辑解锁 | https://yfamilys.com/rewrite/kuwo-unlock.conf |
+| Tidal HiFi | Tidal HiFi 会员解锁 | https://yfamilys.com/rewrite/Tidal-HiFi.conf |
+| 微信读书自动阅读 | 微信读书自动阅读攒积分 | https://yfamilys.com/rewrite/wechatread.conf |
+| Photoshop Express | Photoshop Express 高级订阅解锁 | https://yfamilys.com/rewrite/photoshop.conf |
+| Grammarly | Grammarly Premium 解锁 | https://yfamilys.com/rewrite/grammarly.conf |
+| flomo | flomo 会员解锁 | https://yfamilys.com/rewrite/flomo.conf |
+| Photomath Plus | Photomath Plus 会员解锁（拍照搜题分步详解） | https://yfamilys.com/rewrite/photomath.conf |
+| Fantastical | Fantastical 日历高级订阅解锁 | https://yfamilys.com/rewrite/fantastical.conf |
+| Polarr | Polarr 修图会员解锁 | https://yfamilys.com/rewrite/polarr.conf |
+| Alarmy | Alarmy 闹钟高级版解锁 | https://yfamilys.com/rewrite/alarmy.conf |
+| 去广告 Mix+ | 去广告 Mix+ 通用加强版 | https://yfamilys.com/rewrite/adultraplus.conf |
+| Symbolab Pro | Symbolab Pro 数学解题解锁（拍照搜题分步详解） | https://yfamilys.com/rewrite/symbolab.conf |
+| Day One | Day One 日记会员解锁 | https://yfamilys.com/rewrite/dayone.conf |
+| Endel | Endel 专注/助眠音乐会员解锁 | https://yfamilys.com/rewrite/endel.conf |
+| Drafts | Drafts 速记会员解锁 | https://yfamilys.com/rewrite/drafts.conf |
+| 1Blocker | 1Blocker Safari 去广告会员解锁 | https://yfamilys.com/rewrite/1blocker.conf |
+| MEMRISE | MEMRISE 语言学习会员解锁 | https://yfamilys.com/rewrite/memrise.conf |
+| B612 | B612 咔叽相机会员解锁 | https://yfamilys.com/rewrite/b612.conf |
+| 微信读书 | 微信读书免费卡解锁 | https://yfamilys.com/rewrite/wxds.conf |
+| Audiomack | Audiomack 音乐解锁 | https://yfamilys.com/rewrite/audiomack.conf |
+| iLovePDF | iLovePDF 工具解锁 | https://yfamilys.com/rewrite/ilovepdf.conf |
+| OldRoll | OldRoll 复古胶片相机解锁 | https://yfamilys.com/rewrite/oldroll.conf |
+| Cubox | Cubox 稍后读 Pro 解锁 | https://yfamilys.com/rewrite/cubox.conf |
+| Pixelcut | Pixelcut AI 抠图修图解锁 | https://yfamilys.com/rewrite/pixelcut.conf |
+| 小影 | 小影视频剪辑 VIP 解锁 | https://yfamilys.com/rewrite/xiaoying.conf |
+| Tangerine | Tangerine 习惯打卡解锁 | https://yfamilys.com/rewrite/tangerine.conf |
+| Bazaart | Bazaart AI 拼贴修图解锁 | https://yfamilys.com/rewrite/bazaart.conf |
+| Craft | Craft 笔记文档会员解锁 | https://yfamilys.com/rewrite/craft.conf |
+| ReLens | ReLens 大光圈单反相机会员解锁 | https://yfamilys.com/rewrite/relens.conf |
+| VivaCut | VivaCut 视频剪辑会员解锁 | https://yfamilys.com/rewrite/vivacut.conf |
+| Mondly | Mondly 语言学习会员解锁 | https://yfamilys.com/rewrite/mondly.conf |
+| 美篇 | 美篇 VIP 解锁 | https://yfamilys.com/rewrite/meipian.conf |
+| Mojo | Mojo 动态海报会员解锁 | https://yfamilys.com/rewrite/mojo.conf |
+| Piccollage | Piccollage 拼贴会员解锁 | https://yfamilys.com/rewrite/piccollage.conf |
+| Pillow | Pillow 睡眠高级版解锁 | https://yfamilys.com/rewrite/pillow.conf |
+| Fimo Pro | Fimo Pro 胶片相机解锁 | https://yfamilys.com/rewrite/fimo.conf |
+| 黄油相机 | 黄油相机会员解锁 | https://yfamilys.com/rewrite/hyxj.conf |
+| 有道词典 | 有道词典会员解锁 | https://yfamilys.com/rewrite/ydcd.conf |
+| 石墨文档 | 石墨文档高级功能解锁 | https://yfamilys.com/rewrite/smwd.conf |
+| 无痕去水印 | 无痕去水印会员解锁 | https://yfamilys.com/rewrite/whqsy.conf |
+| 微信听书 | 微信听书会员解锁 | https://yfamilys.com/rewrite/wxts.conf |
+| 纸条 | 纸条年度会员解锁 | https://yfamilys.com/rewrite/zhitiao.conf |
+| Lingokids | Lingokids 儿童英语会员解锁 | https://yfamilys.com/rewrite/lingokids.conf |
+| iScreen | iScreen 桌面小组件会员解锁 | https://yfamilys.com/rewrite/iscreen.conf |
+| 云听 | 云听会员解锁 | https://yfamilys.com/rewrite/yunting.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
@@ -76,6 +120,22 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 - 远程脚本订阅 Js.conf：https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Js.conf
 - 签到脚本（抓 Cookie）：https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Js_Remote_Cookie.conf
 - TestFlight 去地区限制：https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/TestFlightDownload.conf
+
+### curtinp118/Scripthub（脚本解锁 + 签到）
+
+- DreamFace 会员解锁：https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dreamface/dreamface.js
+- 蛋蛋不语 VIP 解锁：https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js
+- 两步路 VIP/SVIP 解锁：https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/2bulu/2bulu.js
+- NewAPI 通用签到（多站点多账号）：https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/new-api/new-api.js
+- QX 完整懒人配置（curtinp118/QuantumultX，智能分流+去广告+重写）：https://raw.githubusercontent.com/curtinp118/QuantumultX/refs/heads/main/profile/QX_Config.conf
+
+### 墨鱼（ddgksf2013）+ 毒奶（limbopro）
+
+- RevenueCat 多合一 VIP 解锁：https://ddgksf2013.top/scripts/revenuecat.vip.js
+- 小红书去广告+去水印：https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf
+- 闲鱼净化：https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf
+- 墨鱼小白 2.0 懒人配置：https://ddgksf2013.top/Profile/QuantumultX.conf
+- 毒奶懒人配置（10 策略组 + TikTok 解锁 + 去网页广告）：https://raw.githubusercontent.com/limbopro/Profiles4limbo/main/full.conf
 
 ## 雷达新发现
 
