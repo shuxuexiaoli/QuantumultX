@@ -105,6 +105,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Lingokids | Lingokids 儿童英语会员解锁 | https://yfamilys.com/rewrite/lingokids.conf |
 | iScreen | iScreen 桌面小组件会员解锁 | https://yfamilys.com/rewrite/iscreen.conf |
 | 云听 | 云听会员解锁 | https://yfamilys.com/rewrite/yunting.conf |
+| APTV | APTV 会员解锁 | https://yfamilys.com/rewrite/aptv.conf |
+| 彩云天气 | 彩云天气 SVIP 会员解锁 | https://yfamilys.com/rewrite/colorweather.conf |
+| Documents | Documents 会员解锁 | https://yfamilys.com/rewrite/documents.conf |
+| Agenda | Agenda 会员解锁 | https://yfamilys.com/rewrite/agenda.conf |
+| HyperWeb | HyperWeb 会员解锁 | https://yfamilys.com/rewrite/hyperweb.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
