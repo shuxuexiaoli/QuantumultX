@@ -110,6 +110,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Documents | Documents 会员解锁 | https://yfamilys.com/rewrite/documents.conf |
 | Agenda | Agenda 会员解锁 | https://yfamilys.com/rewrite/agenda.conf |
 | HyperWeb | HyperWeb 会员解锁 | https://yfamilys.com/rewrite/hyperweb.conf |
+| AdGuard | AdGuard 美区会员解锁 | https://yfamilys.com/rewrite/adguard.conf |
+| pixiv | pixiv Pro 会员解锁 | https://yfamilys.com/rewrite/pixiv.conf |
+| Pandora | Pandora 音乐会员解锁 | https://yfamilys.com/rewrite/pandora.conf |
+| EFEKT 美易 | EFEKT 美易会员解锁 | https://yfamilys.com/rewrite/efekt.conf |
+| Varlens | Varlens 胶片相机会员解锁 | https://yfamilys.com/rewrite/varlens.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
