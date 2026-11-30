@@ -115,6 +115,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Pandora | Pandora 音乐会员解锁 | https://yfamilys.com/rewrite/pandora.conf |
 | EFEKT 美易 | EFEKT 美易会员解锁 | https://yfamilys.com/rewrite/efekt.conf |
 | Varlens | Varlens 胶片相机会员解锁 | https://yfamilys.com/rewrite/varlens.conf |
+| Color Widgets | Color Widgets 桌面小组件会员解锁 | https://yfamilys.com/rewrite/colorwidgets.conf |
+| 傲软抠图 | 傲软抠图会员解锁 | https://yfamilys.com/rewrite/apowersoft.conf |
+| Aloha 浏览器 | Aloha 浏览器会员解锁 | https://yfamilys.com/rewrite/aloha.conf |
+| Kika 键盘 | Kika 键盘会员解锁 | https://yfamilys.com/rewrite/kika.conf |
+| Mix Camera | Mix 相机会员解锁 | https://yfamilys.com/rewrite/mix.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
