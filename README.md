@@ -138,7 +138,6 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 ### NobyDa/Script（最全脚本库）
 
 - 远程脚本订阅 Js.conf：https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Js.conf
-- 签到脚本（抓 Cookie）：https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Js_Remote_Cookie.conf
 - TestFlight 去地区限制：https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/TestFlightDownload.conf
 
 ### curtinp118/Scripthub（脚本解锁 + 签到）
@@ -177,7 +176,6 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 - [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) — 配置与去广告规则
 - [Orz-3/QuantumultX](https://github.com/Orz-3/QuantumultX)
 - [KOP-XIAO/QuantumultX](https://github.com/KOP-XIAO/QuantumultX)
-- [kjfx/QuantumultX](https://github.com/kjfx/QuantumultX) — 新手教程
 - [Koolson/Qure](https://github.com/Koolson/Qure) — 策略组图标
 - [Sliverkiss/QuantumultX](https://github.com/Sliverkiss/QuantumultX) — 脚本索引与订阅
 
