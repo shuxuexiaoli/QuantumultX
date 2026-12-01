@@ -120,6 +120,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Aloha 浏览器 | Aloha 浏览器会员解锁 | https://yfamilys.com/rewrite/aloha.conf |
 | Kika 键盘 | Kika 键盘会员解锁 | https://yfamilys.com/rewrite/kika.conf |
 | Mix Camera | Mix 相机会员解锁 | https://yfamilys.com/rewrite/mix.conf |
+| 有道云笔记 | 有道云笔记 VIP 会员解锁 | https://yfamilys.com/rewrite/ydybj.conf |
+| 马卡龙玩图 | 马卡龙玩图会员解锁 | https://yfamilys.com/rewrite/mklwt.conf |
+| WallCraft | WallCraft 壁纸永久专业版解锁 | https://yfamilys.com/rewrite/wallcraft.conf |
+| Fabulous | Fabulous 习惯养成会员解锁 | https://yfamilys.com/rewrite/fabulous.conf |
+| PEAK | PEAK 大脑训练 Pro 会员解锁 | https://yfamilys.com/rewrite/peak.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
