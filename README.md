@@ -125,6 +125,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | WallCraft | WallCraft 壁纸永久专业版解锁 | https://yfamilys.com/rewrite/wallcraft.conf |
 | Fabulous | Fabulous 习惯养成会员解锁 | https://yfamilys.com/rewrite/fabulous.conf |
 | PEAK | PEAK 大脑训练 Pro 会员解锁 | https://yfamilys.com/rewrite/peak.conf |
+| JibJab | JibJab 换脸搞笑视频会员解锁 | https://yfamilys.com/rewrite/jibjab.conf |
+| BedtimeFan | BedtimeFan 助眠风扇解锁 | https://yfamilys.com/rewrite/BedtimeFan.conf |
+| Daily Yoga | Daily Yoga 瑜伽金星会员解锁 | https://yfamilys.com/rewrite/daily-yoga.conf |
+| Invideo | Invideo AI 视频会员解锁 | https://yfamilys.com/rewrite/invideo.conf |
+| Appraven | Appraven Pro 限免追踪解锁 | https://yfamilys.com/rewrite/appraven.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
