@@ -130,6 +130,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Daily Yoga | Daily Yoga 瑜伽金星会员解锁 | https://yfamilys.com/rewrite/daily-yoga.conf |
 | Invideo | Invideo AI 视频会员解锁 | https://yfamilys.com/rewrite/invideo.conf |
 | Appraven | Appraven Pro 限免追踪解锁 | https://yfamilys.com/rewrite/appraven.conf |
+| 人民日报 | 人民日报去广告 | https://yfamilys.com/rewrite/rmrb.conf |
+| 堆糖 | 堆糖解锁会员 | https://yfamilys.com/rewrite/duitang.conf |
+| Not Boring | Not Boring 天气+闹钟+习惯套装解锁 | https://yfamilys.com/rewrite/notboring.conf |
+| Molycam | Molycam 会员解锁 | https://yfamilys.com/rewrite/molycam.conf |
+| MoneyThings | MoneyThings 解锁会员 | https://yfamilys.com/rewrite/moneythings.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
