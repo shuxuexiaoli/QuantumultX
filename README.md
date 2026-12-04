@@ -135,6 +135,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Not Boring | Not Boring 天气+闹钟+习惯套装解锁 | https://yfamilys.com/rewrite/notboring.conf |
 | Molycam | Molycam 会员解锁 | https://yfamilys.com/rewrite/molycam.conf |
 | MoneyThings | MoneyThings 解锁会员 | https://yfamilys.com/rewrite/moneythings.conf |
+| NoMoCam | NoMoCam 复古胶片相机订阅解锁 | https://yfamilys.com/rewrite/NoMoCam.conf |
+| Collart | Collart 拼贴修图会员解锁 | https://yfamilys.com/rewrite/collart.conf |
+| PDF Viewer | PDF Viewer 会员解锁 | https://yfamilys.com/rewrite/pdfviewer.conf |
+| Vista 看天下 | Vista 看天下会员解锁 | https://yfamilys.com/rewrite/vista.conf |
+| NFC 门禁卡 | NFC 门禁卡公交卡读写神器 VIP 解锁 | https://yfamilys.com/rewrite/nfc.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
