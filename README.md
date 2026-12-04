@@ -140,6 +140,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | PDF Viewer | PDF Viewer 会员解锁 | https://yfamilys.com/rewrite/pdfviewer.conf |
 | Vista 看天下 | Vista 看天下会员解锁 | https://yfamilys.com/rewrite/vista.conf |
 | NFC 门禁卡 | NFC 门禁卡公交卡读写神器 VIP 解锁 | https://yfamilys.com/rewrite/nfc.conf |
+| AccuWeather | AccuWeather 天气会员解锁 | https://yfamilys.com/rewrite/accu.conf |
+| Now 冥想 | Now 冥想会员解锁 | https://yfamilys.com/rewrite/now.conf |
+| 图图记账 | 图图记账永久高级版解锁 | https://yfamilys.com/rewrite/tutu.conf |
+| 斑马海报 | 斑马海报会员解锁 | https://yfamilys.com/rewrite/zebra.conf |
+| PrettyUp | PrettyUp 视频美化解锁 | https://yfamilys.com/rewrite/prettyup.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
