@@ -145,6 +145,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 图图记账 | 图图记账永久高级版解锁 | https://yfamilys.com/rewrite/tutu.conf |
 | 斑马海报 | 斑马海报会员解锁 | https://yfamilys.com/rewrite/zebra.conf |
 | PrettyUp | PrettyUp 视频美化解锁 | https://yfamilys.com/rewrite/prettyup.conf |
+| 克拉壁纸 | 克拉壁纸会员解锁 | https://yfamilys.com/rewrite/clarity.conf |
+| MeisterTask | MeisterTask 任务管理会员解锁 | https://yfamilys.com/rewrite/meistertask.conf |
+| MyPlate | MyPlate 饮食热量记录会员解锁 | https://yfamilys.com/rewrite/myplate.conf |
+| Pixelance | Pixelance 修图会员解锁 | https://yfamilys.com/rewrite/pixelance.conf |
+| Retake | Retake AI 写真会员解锁 | https://yfamilys.com/rewrite/retake.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
