@@ -150,6 +150,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | MyPlate | MyPlate 饮食热量记录会员解锁 | https://yfamilys.com/rewrite/myplate.conf |
 | Pixelance | Pixelance 修图会员解锁 | https://yfamilys.com/rewrite/pixelance.conf |
 | Retake | Retake AI 写真会员解锁 | https://yfamilys.com/rewrite/retake.conf |
+| 爱美剧 | 爱美剧解锁部分功能+去广告 | https://yfamilys.com/rewrite/amj.conf |
+| 电视家 | 电视家解锁会员 | https://yfamilys.com/rewrite/dsj.conf |
+| 网易蜗牛读书 | 网易蜗牛读书解锁会员 | https://yfamilys.com/rewrite/wnds.conf |
+| 看理想 | 看理想会员解锁 | https://yfamilys.com/rewrite/klx.conf |
+| 熊掌记 | 熊掌记解锁 | https://yfamilys.com/rewrite/xzj.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
