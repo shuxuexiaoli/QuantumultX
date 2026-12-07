@@ -155,6 +155,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 网易蜗牛读书 | 网易蜗牛读书解锁会员 | https://yfamilys.com/rewrite/wnds.conf |
 | 看理想 | 看理想会员解锁 | https://yfamilys.com/rewrite/klx.conf |
 | 熊掌记 | 熊掌记解锁 | https://yfamilys.com/rewrite/xzj.conf |
+| 爱企查 VIP | 爱企查 VIP 解锁 | https://yfamilys.com/rewrite/aqc.conf |
+| 傲软 PDF 编辑 | 傲软 PDF 编辑会员解锁 | https://yfamilys.com/rewrite/arpdfbj.conf |
+| 一寸证件照 | 一寸证件照会员解锁 | https://yfamilys.com/rewrite/yczjz.conf |
+| 少年得到 | 少年得到会员解锁 | https://yfamilys.com/rewrite/sndd.conf |
+| WPS 稻壳会员 | WPS 稻壳模板库会员解锁 | https://yfamilys.com/rewrite/doc.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
