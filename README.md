@@ -160,6 +160,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 一寸证件照 | 一寸证件照会员解锁 | https://yfamilys.com/rewrite/yczjz.conf |
 | 少年得到 | 少年得到会员解锁 | https://yfamilys.com/rewrite/sndd.conf |
 | WPS 稻壳会员 | WPS 稻壳模板库会员解锁 | https://yfamilys.com/rewrite/doc.conf |
+| 酷我数字专辑 | 酷我音乐付费数字专辑解锁 | https://yfamilys.com/rewrite/kuwo-unlock.conf |
+| 布丁锁屏 | 布丁锁屏 VIP 解锁 | https://yfamilys.com/rewrite/bdsp.conf |
+| BOOM | BOOM 3D 音效会员解锁 | https://yfamilys.com/rewrite/boom.conf |
+| Ellabook | Ellabook 儿童英文绘本 VIP 解锁 | https://yfamilys.com/rewrite/ellabook.conf |
+| Planny | Planny 日程待办会员解锁 | https://yfamilys.com/rewrite/planny.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
