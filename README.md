@@ -164,6 +164,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | BOOM | BOOM 3D 音效会员解锁 | https://yfamilys.com/rewrite/boom.conf |
 | Ellabook | Ellabook 儿童英文绘本 VIP 解锁 | https://yfamilys.com/rewrite/ellabook.conf |
 | Planny | Planny 日程待办会员解锁 | https://yfamilys.com/rewrite/planny.conf |
+| Ten Percent | Ten Percent 冥想会员解锁 | https://yfamilys.com/rewrite/tenpercent.conf |
+| Sorted | Sorted 日历+待办会员解锁 | https://yfamilys.com/rewrite/sorted.conf |
+| Pocket Lists | Pocket Lists 待办清单会员解锁 | https://yfamilys.com/rewrite/pocketlists.conf |
+| Chic 相机 | Chic 相机（美图旗下）会员解锁 | https://yfamilys.com/rewrite/chic.conf |
+| NoAd 通用去广告 | 通用去广告合集，覆盖上百个 App 的开屏与信息流广告 | https://yfamilys.com/rewrite/AdBlock.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
