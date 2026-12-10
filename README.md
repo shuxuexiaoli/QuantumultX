@@ -169,6 +169,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Pocket Lists | Pocket Lists 待办清单会员解锁 | https://yfamilys.com/rewrite/pocketlists.conf |
 | Chic 相机 | Chic 相机（美图旗下）会员解锁 | https://yfamilys.com/rewrite/chic.conf |
 | NoAd 通用去广告 | 通用去广告合集，覆盖上百个 App 的开屏与信息流广告 | https://yfamilys.com/rewrite/AdBlock.conf |
+| 时光手账 | 时光手账会员解锁 | https://yfamilys.com/rewrite/sgsz.conf |
+| 一甜相机 | 一甜相机会员解锁 | https://yfamilys.com/rewrite/yitian.conf |
+| 钱迹 | 钱迹记账会员解锁 | https://yfamilys.com/rewrite/qj.conf |
+| 莉景天气 | 莉景天气会员解锁 | https://yfamilys.com/rewrite/ljtq.conf |
+| 极速扫描仪 | 极速扫描仪会员解锁 | https://yfamilys.com/rewrite/jssmy.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
