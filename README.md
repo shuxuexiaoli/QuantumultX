@@ -174,6 +174,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 钱迹 | 钱迹记账会员解锁 | https://yfamilys.com/rewrite/qj.conf |
 | 莉景天气 | 莉景天气会员解锁 | https://yfamilys.com/rewrite/ljtq.conf |
 | 极速扫描仪 | 极速扫描仪会员解锁 | https://yfamilys.com/rewrite/jssmy.conf |
+| 忆飞Gif | 忆飞Gif 解锁 | https://yfamilys.com/rewrite/giftr.conf |
+| 奶由壁纸 | 奶由壁纸解锁 | https://yfamilys.com/rewrite/nybz.conf |
+| 指尖时光 | 指尖时光解锁会员 | https://yfamilys.com/rewrite/zjsg.conf |
+| 西窗烛 | 西窗烛会员解锁 | https://yfamilys.com/rewrite/xcz.conf |
+| 豌豆清单 | 豌豆清单解锁会员 | https://yfamilys.com/rewrite/wdqd.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
