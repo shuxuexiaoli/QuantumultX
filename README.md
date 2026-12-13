@@ -184,6 +184,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 傲软投屏 | 傲软投屏会员解锁 | https://yfamilys.com/rewrite/artp.conf |
 | 一木记账 | 一木记账会员解锁 | https://yfamilys.com/rewrite/ymjz.conf |
 | 古诗词大全 | 古诗词大全会员解锁 | https://yfamilys.com/rewrite/gscdq.conf |
+| 小习惯 | 小习惯解锁会员 | https://yfamilys.com/rewrite/xxg.conf |
+| 读书笔记 | 读书笔记解锁会员 | https://yfamilys.com/rewrite/dsbj.conf |
+| Grow | Grow 解锁会员 | https://yfamilys.com/rewrite/grow.conf |
+| 海豚记账本 | 海豚记账本解锁会员 | https://yfamilys.com/rewrite/htjzb.conf |
+| 谜底时钟 | 谜底时钟解锁会员 | https://yfamilys.com/rewrite/mdsz.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
