@@ -189,6 +189,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Grow | Grow 解锁会员 | https://yfamilys.com/rewrite/grow.conf |
 | 海豚记账本 | 海豚记账本解锁会员 | https://yfamilys.com/rewrite/htjzb.conf |
 | 谜底时钟 | 谜底时钟解锁会员 | https://yfamilys.com/rewrite/mdsz.conf |
+| 万能变声器 | 万能变声器解锁 | https://yfamilys.com/rewrite/wnbsq.conf |
+| 儿歌点点 | 儿歌点点会员解锁 | https://yfamilys.com/rewrite/egdd.conf |
+| 新语听书 | 新语听书解锁会员 | https://yfamilys.com/rewrite/xyts.conf |
+| 知音漫客 | 知音漫客解锁付费章节（需登录） | https://yfamilys.com/rewrite/zymk.conf |
+| 青柠海报 | 青柠海报设计解锁 | https://yfamilys.com/rewrite/qnhb.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
