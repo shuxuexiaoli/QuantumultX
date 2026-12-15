@@ -194,6 +194,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 新语听书 | 新语听书解锁会员 | https://yfamilys.com/rewrite/xyts.conf |
 | 知音漫客 | 知音漫客解锁付费章节（需登录） | https://yfamilys.com/rewrite/zymk.conf |
 | 青柠海报 | 青柠海报设计解锁 | https://yfamilys.com/rewrite/qnhb.conf |
+| 皮皮虾 | 皮皮虾去广告和水印 | https://yfamilys.com/rewrite/ppx.conf |
+| 起伏 | 起伏会员解锁 | https://yfamilys.com/rewrite/qifu.conf |
+| 一言 | 一言解锁会员 | https://yfamilys.com/rewrite/yiyan.conf |
+| 搜图神器 | 搜图神器解锁会员 | https://yfamilys.com/rewrite/stsq.conf |
+| iMuseum | iMuseum会员解锁 | https://yfamilys.com/rewrite/imuseum.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
