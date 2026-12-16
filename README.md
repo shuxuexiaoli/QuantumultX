@@ -199,6 +199,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 一言 | 一言解锁会员 | https://yfamilys.com/rewrite/yiyan.conf |
 | 搜图神器 | 搜图神器解锁会员 | https://yfamilys.com/rewrite/stsq.conf |
 | iMuseum | iMuseum会员解锁 | https://yfamilys.com/rewrite/imuseum.conf |
+| Fileball | Fileball会员解锁 | https://yfamilys.com/rewrite/fileball.conf |
+| Usage | Usage解锁会员 | https://yfamilys.com/rewrite/usage.conf |
+| TODO清单 | Todo清单解锁会员 | https://yfamilys.com/rewrite/todo.conf |
+| 手机扫描仪 | 手机扫描仪会员解锁 | https://yfamilys.com/rewrite/sjsmy.conf |
+| 音频剪辑 | 音频剪辑解锁会员 | https://yfamilys.com/rewrite/ypjj.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
