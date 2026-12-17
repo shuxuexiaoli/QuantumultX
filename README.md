@@ -204,6 +204,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | TODO清单 | Todo清单解锁会员 | https://yfamilys.com/rewrite/todo.conf |
 | 手机扫描仪 | 手机扫描仪会员解锁 | https://yfamilys.com/rewrite/sjsmy.conf |
 | 音频剪辑 | 音频剪辑解锁会员 | https://yfamilys.com/rewrite/ypjj.conf |
+| 去广告 mix | APP启动页去广告融合版 | https://yfamilys.com/rewrite/adultra.conf |
+| Ego Reader | Ego Reader解锁会员 | https://yfamilys.com/rewrite/ego.conf |
+| 指尖笔记 | 指尖笔记解锁会员 | https://yfamilys.com/rewrite/zjbj.conf |
+| Percento | Percento解锁会员 | https://yfamilys.com/rewrite/percento.conf |
+| FitnessView | FitnessView解锁会员 | https://yfamilys.com/rewrite/fnv.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
