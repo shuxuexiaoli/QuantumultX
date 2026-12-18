@@ -209,6 +209,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 指尖笔记 | 指尖笔记解锁会员 | https://yfamilys.com/rewrite/zjbj.conf |
 | Percento | Percento解锁会员 | https://yfamilys.com/rewrite/percento.conf |
 | FitnessView | FitnessView解锁会员 | https://yfamilys.com/rewrite/fnv.conf |
+| Workout For Women | Workout For Women解锁 | https://yfamilys.com/rewrite/wfw.conf |
+| Panda小组件 | Panda桌面小组件解锁 | https://yfamilys.com/rewrite/panda.conf |
+| Motivation | Motivation解锁会员 | https://yfamilys.com/rewrite/motivation.conf |
+| 7分钟HIIT运动 | 7分钟HIIT运动解锁会员 | https://yfamilys.com/rewrite/seven.conf |
+| 拼图酱 | 拼图酱会员解锁 | https://yfamilys.com/rewrite/ptj.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
