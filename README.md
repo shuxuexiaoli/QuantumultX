@@ -214,6 +214,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Motivation | Motivation解锁会员 | https://yfamilys.com/rewrite/motivation.conf |
 | 7分钟HIIT运动 | 7分钟HIIT运动解锁会员 | https://yfamilys.com/rewrite/seven.conf |
 | 拼图酱 | 拼图酱会员解锁 | https://yfamilys.com/rewrite/ptj.conf |
+| 语文趣配音 | 语文趣配音解锁会员 | https://yfamilys.com/rewrite/ywqpy.conf |
+| 小小优趣 | 小小优趣解锁会员 | https://yfamilys.com/rewrite/xxyq.conf |
+| 阿布睡前故事 | 阿布睡前故事解锁会员 | https://yfamilys.com/rewrite/absqgs.conf |
+| 淘票票评分 | 支付宝内淘票票显示豆瓣评分 | https://yfamilys.com/rewrite/tpp.conf |
+| 小组件盒子 | 小组件盒子解锁会员 | https://yfamilys.com/rewrite/xzjhz.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
