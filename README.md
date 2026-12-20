@@ -219,6 +219,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 阿布睡前故事 | 阿布睡前故事解锁会员 | https://yfamilys.com/rewrite/absqgs.conf |
 | 淘票票评分 | 支付宝内淘票票显示豆瓣评分 | https://yfamilys.com/rewrite/tpp.conf |
 | 小组件盒子 | 小组件盒子解锁会员 | https://yfamilys.com/rewrite/xzjhz.conf |
+| 多重搜索 | Google 搜索前缀快速跳转维基/百度/GitHub/有道/豆瓣/知乎等 | https://yfamilys.com/rewrite/multisearch.conf |
+| 卡片日记 | 卡片日记解锁会员 | https://yfamilys.com/rewrite/kprj.conf |
+| 色采 | 色采解锁会员 | https://yfamilys.com/rewrite/sc.conf |
+| 叮叮水印相机 | 叮叮水印相机解锁会员 | https://yfamilys.com/rewrite/ddsyxj.conf |
+| 海报工厂 | 海报工厂解锁会员 | https://yfamilys.com/rewrite/hbgc.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
