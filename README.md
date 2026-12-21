@@ -224,6 +224,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 色采 | 色采解锁会员 | https://yfamilys.com/rewrite/sc.conf |
 | 叮叮水印相机 | 叮叮水印相机解锁会员 | https://yfamilys.com/rewrite/ddsyxj.conf |
 | 海报工厂 | 海报工厂解锁会员 | https://yfamilys.com/rewrite/hbgc.conf |
+| ShadowLink VPN | ShadowLink VPN 解锁会员节点 | https://yfamilys.com/rewrite/shadowlinkvpn.conf |
+| Https 抓包 | Https 抓包解锁订阅 | https://yfamilys.com/rewrite/https.conf |
+| 幻影相册 | 幻影相册 VIP 解锁 | https://yfamilys.com/rewrite/hyxc.conf |
+| 螺畤大语文 | 螺畤大语文解锁会员 | https://yfamilys.com/rewrite/lsdyw.conf |
+| 精塾国学 | 精塾国学解锁会员 | https://yfamilys.com/rewrite/jsgx.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
