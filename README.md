@@ -229,6 +229,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 幻影相册 | 幻影相册 VIP 解锁 | https://yfamilys.com/rewrite/hyxc.conf |
 | 螺畤大语文 | 螺畤大语文解锁会员 | https://yfamilys.com/rewrite/lsdyw.conf |
 | 精塾国学 | 精塾国学解锁会员 | https://yfamilys.com/rewrite/jsgx.conf |
+| TOKCAM | TOKCAM解锁永久订阅 | https://yfamilys.com/rewrite/tokcam.conf |
+| 来音智能陪练 | 来音智能陪练解锁会员 | https://yfamilys.com/rewrite/ly.conf |
+| 网速测试大师 | 网速测试大师解锁会员 | https://yfamilys.com/rewrite/wscsds.conf |
+| 即刻运动 | 即刻运动解锁会员 | https://yfamilys.com/rewrite/jkyd.conf |
+| 中华诗词库 | 中华诗词库解锁会员 | https://yfamilys.com/rewrite/zhsck.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
