@@ -234,6 +234,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 网速测试大师 | 网速测试大师解锁会员 | https://yfamilys.com/rewrite/wscsds.conf |
 | 即刻运动 | 即刻运动解锁会员 | https://yfamilys.com/rewrite/jkyd.conf |
 | 中华诗词库 | 中华诗词库解锁会员 | https://yfamilys.com/rewrite/zhsck.conf |
+| AI换脸秀 | AI换脸秀会员解锁 | https://yfamilys.com/rewrite/ai.conf |
+| 第一弹 | 第一弹去广告+原画 | https://yfamilys.com/rewrite/dyd.conf |
+| 电子请柬制作 | 电子请柬制作解锁会员 | https://yfamilys.com/rewrite/dzqj.conf |
+| 绘影字幕 | 绘影字幕解锁会员 | https://yfamilys.com/rewrite/hyzm.conf |
+| 充电助手 | 充电助手解锁会员 | https://yfamilys.com/rewrite/cdzs.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
