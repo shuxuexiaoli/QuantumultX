@@ -239,6 +239,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 电子请柬制作 | 电子请柬制作解锁会员 | https://yfamilys.com/rewrite/dzqj.conf |
 | 绘影字幕 | 绘影字幕解锁会员 | https://yfamilys.com/rewrite/hyzm.conf |
 | 充电助手 | 充电助手解锁会员 | https://yfamilys.com/rewrite/cdzs.conf |
+| 漫画台 lite | 漫画台 lite 微信小程序解锁 | https://yfamilys.com/rewrite/mht.conf |
+| 网速管家 | 网速管家解锁会员 | https://yfamilys.com/rewrite/wsgj.conf |
+| 尽简衣橱 | 尽简衣橱解锁会员 | https://yfamilys.com/rewrite/jjyc.conf |
+| 日杂相机 | 日杂相机解锁会员 | https://yfamilys.com/rewrite/rzxj.conf |
+| 字体册 | 字体册解锁会员 | https://yfamilys.com/rewrite/ztc.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
