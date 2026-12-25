@@ -244,6 +244,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 尽简衣橱 | 尽简衣橱解锁会员 | https://yfamilys.com/rewrite/jjyc.conf |
 | 日杂相机 | 日杂相机解锁会员 | https://yfamilys.com/rewrite/rzxj.conf |
 | 字体册 | 字体册解锁会员 | https://yfamilys.com/rewrite/ztc.conf |
+| 目标地图 | 目标地图解锁 | https://yfamilys.com/rewrite/mbdt.conf |
+| 向日葵阅读 | 向日葵阅读解锁会员 | https://yfamilys.com/rewrite/xrk.conf |
+| 私密相册管家 | 私密相册管家解锁会员 | https://yfamilys.com/rewrite/smxcgj.conf |
+| 猫头鹰文件 | 猫头鹰文件解锁会员 | https://yfamilys.com/rewrite/mtywj.conf |
+| 简讯 | 简讯解锁会员 | https://yfamilys.com/rewrite/jianxun.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
