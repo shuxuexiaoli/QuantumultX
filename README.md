@@ -249,6 +249,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 私密相册管家 | 私密相册管家解锁会员 | https://yfamilys.com/rewrite/smxcgj.conf |
 | 猫头鹰文件 | 猫头鹰文件解锁会员 | https://yfamilys.com/rewrite/mtywj.conf |
 | 简讯 | 简讯解锁会员 | https://yfamilys.com/rewrite/jianxun.conf |
+| 米克锁屏 | 米克锁屏解锁会员 | https://yfamilys.com/rewrite/mksp.conf |
+| 闪萌表情 | 闪萌表情解锁会员 | https://yfamilys.com/rewrite/smbq.conf |
+| VCUS | VCUS会员解锁 | https://yfamilys.com/rewrite/vcus.conf |
+| 可拍 | 可拍解锁会员 | https://yfamilys.com/rewrite/kepai.conf |
+| 一键换脸 | 一键换脸解锁会员 | https://yfamilys.com/rewrite/yjhl.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
