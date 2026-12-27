@@ -254,6 +254,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | VCUS | VCUS会员解锁 | https://yfamilys.com/rewrite/vcus.conf |
 | 可拍 | 可拍解锁会员 | https://yfamilys.com/rewrite/kepai.conf |
 | 一键换脸 | 一键换脸解锁会员 | https://yfamilys.com/rewrite/yjhl.conf |
+| Emmo | Emmo解锁会员 | https://yfamilys.com/rewrite/emmo.conf |
+| 如期 | 如期会员解锁 | https://yfamilys.com/rewrite/rq.conf |
+| 灵敢足迹 | 灵敢足迹解锁会员 | https://yfamilys.com/rewrite/lgzj.conf |
+| 格志日记 | 格志日记解锁会员 | https://yfamilys.com/rewrite/gzrj.conf |
+| 好事发生 | 好事发生解锁会员 | https://yfamilys.com/rewrite/hsfs.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
