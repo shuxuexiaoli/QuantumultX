@@ -259,6 +259,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 灵敢足迹 | 灵敢足迹解锁会员 | https://yfamilys.com/rewrite/lgzj.conf |
 | 格志日记 | 格志日记解锁会员 | https://yfamilys.com/rewrite/gzrj.conf |
 | 好事发生 | 好事发生解锁会员 | https://yfamilys.com/rewrite/hsfs.conf |
+| 汇中考 | 汇中考解锁会员 | https://yfamilys.com/rewrite/hzk.conf |
+| 过期啦 | 过期啦解锁会员 | https://yfamilys.com/rewrite/gql.conf |
+| Lifeviewer | Lifeviewer解锁会员 | https://yfamilys.com/rewrite/lifeviewer.conf |
+| 我的番茄 | 我的番茄解锁会员 | https://yfamilys.com/rewrite/wdfq.conf |
+| Watchout | Watchout小组件解锁会员 | https://yfamilys.com/rewrite/watchout.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
