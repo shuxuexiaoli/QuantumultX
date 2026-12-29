@@ -264,6 +264,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | Lifeviewer | Lifeviewer解锁会员 | https://yfamilys.com/rewrite/lifeviewer.conf |
 | 我的番茄 | 我的番茄解锁会员 | https://yfamilys.com/rewrite/wdfq.conf |
 | Watchout | Watchout小组件解锁会员 | https://yfamilys.com/rewrite/watchout.conf |
+| CEO周课 | CEO周课解锁 | https://yfamilys.com/rewrite/ceo.conf |
+| Emote | Emote解锁会员 | https://yfamilys.com/rewrite/emote.conf |
+| StyleArt | StyleArt解锁会员 | https://yfamilys.com/rewrite/styleart.conf |
+| icon Killer | icon Killer解锁会员 | https://yfamilys.com/rewrite/iconkiller.conf |
+| 配音 | 配音解锁会员 | https://yfamilys.com/rewrite/peiyin.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
