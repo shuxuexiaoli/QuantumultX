@@ -269,6 +269,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | StyleArt | StyleArt解锁会员 | https://yfamilys.com/rewrite/styleart.conf |
 | icon Killer | icon Killer解锁会员 | https://yfamilys.com/rewrite/iconkiller.conf |
 | 配音 | 配音解锁会员 | https://yfamilys.com/rewrite/peiyin.conf |
+| 博商小麦 | 博商小麦解锁会员 | https://yfamilys.com/rewrite/bsxm.conf |
+| 咖映 | 咖映会员解锁 | https://yfamilys.com/rewrite/ky.conf |
+| 飞鱼计划 | 飞鱼计划解锁会员 | https://yfamilys.com/rewrite/fyjh.conf |
+| 一书一课 | 一书一课解锁会员 | https://yfamilys.com/rewrite/ysyk.conf |
+| 汉堡儿童故事 | 汉堡儿童故事解锁会员 | https://yfamilys.com/rewrite/hbetgs.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
