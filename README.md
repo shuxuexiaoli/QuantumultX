@@ -274,6 +274,11 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 飞鱼计划 | 飞鱼计划解锁会员 | https://yfamilys.com/rewrite/fyjh.conf |
 | 一书一课 | 一书一课解锁会员 | https://yfamilys.com/rewrite/ysyk.conf |
 | 汉堡儿童故事 | 汉堡儿童故事解锁会员 | https://yfamilys.com/rewrite/hbetgs.conf |
+| 大蓝鲸 | 大蓝鲸解锁会员 | https://yfamilys.com/rewrite/dalanjing.conf |
+| FainTV | FainTV解锁会员去广告 | https://yfamilys.com/rewrite/faintv.conf |
+| 天天豆 | 天天豆解锁会员 | https://yfamilys.com/rewrite/ttd.conf |
+| 乃糖小组件 | 乃糖小组件解锁会员 | https://yfamilys.com/rewrite/nt.conf |
+| 7动 | 7动解锁会员 | https://yfamilys.com/rewrite/7dong.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
