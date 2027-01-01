@@ -279,6 +279,10 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 | 天天豆 | 天天豆解锁会员 | https://yfamilys.com/rewrite/ttd.conf |
 | 乃糖小组件 | 乃糖小组件解锁会员 | https://yfamilys.com/rewrite/nt.conf |
 | 7动 | 7动解锁会员 | https://yfamilys.com/rewrite/7dong.conf |
+| proKnockout | proKnockout解锁会员 | https://yfamilys.com/rewrite/proknockout.conf |
+| 长相思 | 长相思解锁会员 | https://yfamilys.com/rewrite/cxs.conf |
+| 幻休 | 幻休解锁会员 | https://yfamilys.com/rewrite/hx.conf |
+| FoMz | FoMz解锁会员 | https://yfamilys.com/rewrite/fomz.conf |
 该仓库共有 260 多个重写，上面是常用的一批；其余在仓库 README 里按名字找，链接形如 `https://yfamilys.com/rewrite/<名字>.conf`。
 
 ## 订阅链接
@@ -307,6 +311,7 @@ Quantumult X 脚本与资源合集：破解软件重写脚本、去广告、会�
 - RevenueCat 多合一 VIP 解锁：https://ddgksf2013.top/scripts/revenuecat.vip.js
 - 小红书去广告+去水印：https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf
 - 闲鱼净化：https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf
+- 百度贴吧净化（墨鱼版去广告）：https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/TieBaAds.conf
 - 墨鱼小白 2.0 懒人配置：https://ddgksf2013.top/Profile/QuantumultX.conf
 - 毒奶懒人配置（10 策略组 + TikTok 解锁 + 去网页广告）：https://raw.githubusercontent.com/limbopro/Profiles4limbo/main/full.conf
 
